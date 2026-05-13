@@ -1,0 +1,139 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header{
+    display: flex;
+    padding: 15px 25px;
+    width: 85%;
+    margin: 0px auto;
+    align-items: center;
+    justify-content: space-between;
+}
+.navigation{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 65%;
+}
+nav{
+    padding: 15px;
+    width: 80%;
+}
+.logo a{
+    font-size: 35px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.logo a span{
+    font-style: italic;
+    font-size: 28px;
+    color: #6f42e8;
+}
+.principal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+}
+.principal li span, .price{
+    font-size: 18px;
+    text-decoration: none;
+    color: black;
+}
+.parent:hover .enfant{
+    display: block;
+}
+.parent{
+    position: relative;
+}
+.enfant{
+    position: absolute;
+    display: none;
+    top: 100%;
+    width: 100px;
+    left: 10px;
+    box-shadow: 0px 0px 2px black;
+}
+.enfant ul{
+    list-style: none;
+}
+.enfant ul li{
+    margin-bottom: 10px;
+}
+.enfant a{
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+}
+.enfant a:hover{
+    background-color: rgb(187, 180, 180);
+    color: #6f42e8;
+}
+.button{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.S{
+    text-decoration: none;
+    font-size: 18px;
+    color: #6f42e8;
+}
+.S1{
+    background-color: #6f42e8;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 25px;
+}
+.S1:hover{
+    background-color: white;
+    color: #6f42e8;
+    border: 2px solid #6f42e8;
+}
+.millieu{
+    /*border: #6f42e8 2px solid;*/
+    width: 90%;
+    margin: 20px auto;
+    padding: 25px;
+    display: flex;
+}
+.gauche{
+    border: #6f42e8 2px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    width: 80%;
+    padding: 15px;
+}
+h1{
+    font-size: 4em;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+}
+.btn a{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 15px 40px;
+    background-color: #6f42e8;
+    border-radius: 25px;
+}
+.btn div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.w{
+    background: linear-gradient( 90deg, #7B5CF5, #F5A97F);
+    color: transparent;
+    background-clip: text;
+}
